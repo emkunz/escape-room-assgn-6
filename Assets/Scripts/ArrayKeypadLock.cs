@@ -31,11 +31,6 @@ public class ArrayKeypadLock : MonoBehaviour
         }
     }
 
-    public void DestroyThyself()
-    {
-        Destroy(this);
-    }
-
     private void CheckCode()
     {
         bool isMatch = true;
