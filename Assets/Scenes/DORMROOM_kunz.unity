@@ -119,6 +119,60 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &86280482 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1301299962433576674, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
+  m_PrefabInstance: {fileID: 718638107}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &86280483 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3389304254797006233, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
+  m_PrefabInstance: {fileID: 718638107}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &86280484
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 86280482}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1048259711176262175, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
+--- !u!64 &86280485
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 86280483}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4523576878071891012, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
 --- !u!1 &128731379
 GameObject:
   m_ObjectHideFlags: 0
@@ -1078,6 +1132,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -856336519961356618, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 664438678}
+    - targetCorrespondingSourceObject: {fileID: 3389304254797006233, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 86280485}
     - targetCorrespondingSourceObject: {fileID: 4373755574485294491, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 718638112}
@@ -1090,6 +1147,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6695304551642739032, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1658900581}
+    - targetCorrespondingSourceObject: {fileID: -1301299962433576674, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 86280484}
     - targetCorrespondingSourceObject: {fileID: -1828743379076027841, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 718638109}
@@ -1597,7 +1657,7 @@ MonoBehaviour:
   requestBodyTrackingPermissionOnStartup: 0
   requestFaceTrackingPermissionOnStartup: 0
   requestEyeTrackingPermissionOnStartup: 0
-  requestScenePermissionOnStartup: 0
+  requestScenePermissionOnStartup: 1
   requestRecordAudioPermissionOnStartup: 0
   requestPassthroughCameraAccessPermissionOnStartup: 0
   _localDimming: 1
