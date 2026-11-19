@@ -25,7 +25,10 @@ public class ArrayKeypadLock : MonoBehaviour
 
     public void Backspace()
     {
-        playerInput.RemoveAt(playerInput.Count - 1);
+        if (playerInput.Count > 0)
+        {
+           playerInput.RemoveAt(playerInput.Count - 1); 
+        }
     }
 
     public void DestroyThyself()
