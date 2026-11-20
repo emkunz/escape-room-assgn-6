@@ -1311,12 +1311,24 @@ PrefabInstance:
       value: LOCK
       objectReference: {fileID: 0}
     - target: {fileID: 4781021511484129813, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.072068915
+      objectReference: {fileID: 0}
+    - target: {fileID: 4781021511484129813, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.02
+      value: 0.019999998
       objectReference: {fileID: 0}
     - target: {fileID: 4781021511484129813, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.776
+      value: -3.7759995
+      objectReference: {fileID: 0}
+    - target: {fileID: 4781021511484129813, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4781021511484129813, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -7.3896445e-13
       objectReference: {fileID: 0}
     - target: {fileID: 4880340011183803369, guid: c161f837d7b1c994db75dd1f3d5c9dd1, type: 3}
       propertyPath: m_StaticEditorFlags
