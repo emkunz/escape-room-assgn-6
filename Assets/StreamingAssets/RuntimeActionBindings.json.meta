@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/StreamingAssets/RuntimeActionBindings.json.meta
 guid: 9aad401a1272c9147b5bc6c308392d16
+========
+guid: 05ab1a333d791419ea3b0edef8ce7c3a
+>>>>>>>> ba9c4d2113e47d17fea34bf1ec4d4d92ae4e974a:Assets/Scenes/RIYA ROOM PAPER.unity.meta
 DefaultImporter:
   externalObjects: {}
   userData: 
