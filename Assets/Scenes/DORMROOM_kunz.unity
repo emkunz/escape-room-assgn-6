@@ -773,7 +773,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4fd0970603322e24f846c8f2df19e9d2, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.394
+      value: -1.377
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4fd0970603322e24f846c8f2df19e9d2, type: 3}
       propertyPath: m_LocalPosition.y
@@ -781,7 +781,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4fd0970603322e24f846c8f2df19e9d2, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -6.214
+      value: -6.283
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4fd0970603322e24f846c8f2df19e9d2, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2758,6 +2758,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 49520c8649f3ab24587016d9d5105a77, type: 3}
       insertIndex: -1
       addedObject: {fileID: 799027172}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 49520c8649f3ab24587016d9d5105a77, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1201649058}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 49520c8649f3ab24587016d9d5105a77, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1201649057}
     - targetCorrespondingSourceObject: {fileID: -7711549024068051188, guid: 49520c8649f3ab24587016d9d5105a77, type: 3}
       insertIndex: -1
       addedObject: {fileID: 799027194}
@@ -4653,6 +4659,35 @@ MonoBehaviour:
   installationRoutineCheckpoint:
     _installationRoutineId: 
     _installationVariants: []
+--- !u!114 &1201649057
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 799027171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52fb02ca86906e243afc5c74fe127734, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VentKeypad
+  correctCode: 82777443333555
+  ventDoor: {fileID: 0}
+  openAngle: 90
+  openSpeed: 2
+--- !u!114 &1201649058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 799027171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 435ccd6ba13b9bd49a4172576cb47857, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectNameButton
+  targetObject: {fileID: 0}
 --- !u!1 &1201855100
 GameObject:
   m_ObjectHideFlags: 0
